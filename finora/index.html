@@ -1,0 +1,231 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Finora | Interactive preview</title>
+<style>
+*{box-sizing:border-box}
+body{--bg:white;--ink:#18181b;--muted:#53615e;--line:#dbe6e1;--green:#047857;--mint:#defaec;background:var(--bg);color:var(--ink);font:16px "Segoe UI",Arial,sans-serif;width:min(93%,1200px);margin:auto}
+.dark{color-scheme:dark;--bg:#101918;--ink:#f1faf7;--muted:#b5c5c1;--line:#31443f;--green:#63ebba;--mint:#193e33}
+header,nav,.row,.logo,.actions,.key{display:flex;align-items:center;gap:14px}
+header,.row{justify-content:space-between}
+header{padding:22px 0}
+.logo{font-size:32px;font-weight:750;letter-spacing:-1.6px;gap:6px}
+.logo:before{content:"";width:31px;height:36px;background:linear-gradient(150deg,#10bd7c 30%,#047857 31%,#059669 62%,#10b981 63%);clip-path:polygon(0 23%,25% 0,100% 0,74% 24%,31% 24%,31% 37%,78% 37%,53% 60%,31% 60%,31% 74%,0 100%)}
+button,a,select{cursor:pointer;color:inherit;background:transparent;border:1px solid var(--line);border-radius:10px;font:600 15px "Segoe UI",Arial,sans-serif;padding:12px 17px;text-decoration:none}
+button:hover,a:hover,select:hover{border-color:var(--green);color:var(--green)}
+.primary,.primary:hover{background:#047857;color:white;border-color:#047857}
+.primary:hover{background:#065f46}
+nav a,aside button{border:0}
+.hero{text-align:center;padding:clamp(36px,4vw,70px) 0 48px}
+h1{margin:0;font-size:clamp(42px,6.4vw,90px);line-height:1.06;letter-spacing:-.06em}
+em{font-style:normal;color:var(--green)}
+p{color:var(--muted);line-height:1.5}
+.hero p{font-size:clamp(17px,1.8vw,23px);margin:16px auto 28px}
+.actions{justify-content:center}.actions a{padding:15px 24px;font-size:17px}
+main{display:grid;grid-template-columns:190px 1fr;border:1px solid #05966970;border-radius:20px;box-shadow:0 10px 54px #0596691c;scroll-margin:20px}
+aside{border-right:1px solid var(--line);padding:26px 12px}
+aside .logo{font-size:25px;margin:0 10px 25px}
+aside button{text-align:left;width:100%;margin:3px 0}
+[aria-pressed=true]{background:var(--mint);color:var(--green)}
+article{min-width:0;padding:25px}
+h2,h3{margin:0;letter-spacing:-.04em}h2{font-size:29px}h3{font-size:18px}
+select{padding:9px}
+.stats,.charts{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:18px}
+section{padding:17px;border:1px solid var(--line);border-radius:14px;min-width:0}
+.stats section{color:var(--muted);font-size:14px}
+.stats b{display:block;font-size:clamp(22px,2.4vw,35px);letter-spacing:-.04em;color:var(--ink)}
+.stats span{float:right;color:var(--green);background:var(--mint);border-radius:10px;padding:8px 12px;font-size:20px}
+.charts{grid-template-columns:1.65fr 1fr}
+.plot{position:relative;margin:32px 13px 28px 41px;height:166px}
+svg,.dot,.tick,.label{position:absolute}
+svg{width:100%;height:100%;overflow:visible}
+.tick,.label{font-size:12px;color:var(--muted)}
+.tick{right:calc(100% + 7px);transform:translateY(-50%)}
+.label{top:105%;transform:translateX(-50%)}
+.dot{padding:0;width:26px;height:26px;border:0;transform:translate(-50%,-50%)}
+.dot:before{content:"";display:block;margin:auto;background:var(--bg);border:3px solid var(--green);width:7px;height:7px;border-radius:50%}
+output{position:absolute;white-space:nowrap;background:var(--ink);color:var(--bg);padding:6px 9px;border-radius:7px;font-size:12px;transform:translate(-50%,-115%);pointer-events:none}
+.ring{width:116px;aspect-ratio:1;margin:12px auto;border-radius:50%;display:grid;place-items:center}
+.ring b{width:70%;aspect-ratio:1;background:var(--bg);border-radius:50%;display:grid;place-items:center}
+.key{width:100%;font-size:13px;border:0;padding:4px;gap:6px}
+.key:before{content:"";width:10px;height:10px;border-radius:3px;background:var(--swatch)}
+.key span{margin-left:auto}
+table{width:100%;margin-top:22px;border-collapse:collapse;text-align:left;font-size:14px}
+td,th{padding:15px 3px;border-bottom:1px solid var(--line)}td:last-child,th:last-child{text-align:right}
+footer{padding:22px 0 40px;color:var(--muted);font-size:13px;text-align:center}
+@media(max-width:1000px){
+main{display:block}aside{display:flex;border:0;border-bottom:1px solid var(--line);padding:8px;justify-content:center}aside button{width:auto}
+aside .logo,.stats span{display:none}}
+@media(max-width:760px){
+nav{display:none}.hero{padding:28px 0 38px}h1 em{display:block}
+.actions{gap:8px}.actions a{font-size:14px;padding:13px 11px}
+article{padding:12px}aside button{font-size:13px;padding:12px 6px}
+.stats,.charts{gap:6px;margin-top:12px}.charts{grid-template-columns:1fr}
+section{padding:12px}.stats section{padding:10px 3px;text-align:center;font-size:12px}.stats b{font-size:clamp(15px,4.5vw,23px)}
+h2{font-size:21px}table{font-size:12px}select{font-size:13px}}
+#features{margin:clamp(52px,7vw,98px) auto 42px;padding:0;border:0}
+#features h2{text-align:center;font-size:clamp(30px,3.5vw,48px);line-height:1.12;text-wrap:balance;margin-bottom:clamp(24px,3vw,40px)}
+.tools{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,1.6vw,24px);list-style:none;margin:0;padding:0}
+.tools li{padding:clamp(22px,2.3vw,34px);border-radius:16px;background:#18181b;color:white;border:1px solid #18181b}
+.dark .tools li{border-color:#47655a}
+.tools svg{position:static;display:block;width:62px;height:62px;padding:14px;background:#065f46;border-radius:14px;stroke:#bbf7d0;fill:none;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round;margin-bottom:21px}
+.tools h3{font-size:clamp(21px,2vw,27px);line-height:1.2}
+.tools p{margin:10px 0 0;color:#e4e4e7;font-size:17px}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+.tools li{transition:transform .2s,box-shadow .2s}
+.tools li:hover{transform:translateY(-4px);box-shadow:0 12px 25px #052e1624}}
+@media(max-width:850px){.tools{grid-template-columns:1fr}.tools svg{width:52px;height:52px;padding:11px;margin-bottom:16px}}
+#pricing{border:0;padding:0;margin:clamp(56px,7vw,100px) auto 42px;scroll-margin:24px}
+#pricing h2{text-align:center;font-size:clamp(32px,3.6vw,50px)}
+#pricing>p{text-align:center;margin:8px 0 32px;font-size:18px}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,1.6vw,24px)}
+.plan{border:1px solid var(--line);border-radius:18px;padding:clamp(20px,2.3vw,34px);display:flex;flex-direction:column;align-items:start}
+.plan h3{font-size:28px;margin-top:34px}
+.plan small{height:26px;padding:4px 12px;border-radius:20px;background:#a7f3d0;color:#064e3b;font-weight:700}
+.plan small+h3{margin-top:8px}
+.plan p{margin:12px 0 0;display:flex;align-items:center;gap:8px}
+.plan strong{font-size:48px;line-height:1.15;letter-spacing:-.05em;color:var(--ink)}
+.plan ul{width:100%;padding:22px 0 32px;margin:24px 0 0;border-top:1px solid var(--line);list-style:none;display:grid;gap:15px}
+.plan li:before{content:"✓";font-weight:800;color:var(--green);margin-right:10px}
+.plan button{margin-top:auto;width:100%;border-color:currentColor;font-size:17px}
+.plan button:hover{background:var(--mint)}
+.plan.pro{background:#18181b;--ink:#fff;color:white;--green:#a7f3d0;--muted:#d4d4d8;--line:#46544e}
+.pro button{color:#082f24;background:#a7f3d0;border-color:transparent}
+.pro button:hover{background:#d1fae5}
+.dark .pro{border-color:#a7f3d0}
+dialog{background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:18px;width:min(92%,400px);padding:28px}
+dialog::backdrop{background:#081b18aa}
+@media(max-width:850px){.plans{grid-template-columns:1fr;max-width:480px;margin:auto}.plan h3{margin-top:0}}
+@media(max-width:760px){header{flex-wrap:wrap;gap:10px}nav{display:flex;order:3;justify-content:space-around;width:100%;gap:0}nav a{padding:8px}}
+#faq{display:grid;grid-template-columns:34% 1fr;gap:5%;padding:0;border:0;margin:clamp(64px,8vw,110px) auto;scroll-margin:30px}
+#faq h2{font-size:clamp(36px,4.1vw,56px);line-height:1.06;max-width:10ch}
+#faq svg{position:static;width:64px;height:64px;padding:15px;border-radius:15px;background:var(--mint);color:var(--green);margin-bottom:20px}
+#faq p{font-size:17px}
+details{border:1px solid var(--line);border-radius:14px;margin-bottom:12px}
+details[open]{background:var(--mint);border-color:#05966970}
+summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:19px 22px;font-size:clamp(17px,1.6vw,21px);font-weight:650;letter-spacing:-.025em}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font-size:28px;line-height:1;color:var(--green)}
+details[open] summary:after{content:"−"}
+details p{margin:0;padding:0 22px 22px;color:var(--ink)}
+summary:hover{color:var(--green)}
+@media(prefers-reduced-motion:no-preference){
+details[open] p{animation:appear .2s ease-out}
+@keyframes appear{from{opacity:0;transform:translateY(-5px)}}}
+footer{border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+footer .logo{font-size:24px;color:var(--ink)}
+footer a{border:0;color:var(--green);padding:10px 0}
+@media(max-width:850px){#faq{grid-template-columns:1fr;gap:12px}#faq h2{max-width:none}#faq svg{margin-bottom:12px}footer{flex-direction:column;gap:8px}nav{gap:0}nav a{padding:12px 7px}}
+@media(max-width:380px){nav a{font-size:14px;padding:12px 4px}.logo{font-size:26px}#theme{padding:10px}}
+</style>
+<header id="top"><div class=logo>Finora</div><nav><a href="#demo" data-view="Overview">Overview</a><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></nav><button id=theme>☾ Dark mode</button></header>
+<div class=hero><h1>Your finances, <em>in focus.</em></h1>
+<p>Track income, manage expenses and send invoices in one place.</p>
+<div class=actions><a class=primary data-view="Overview" href="#demo">Explore demo ↗</a><a data-view="Invoices" href="#demo">View invoices</a></div></div>
+<main id=demo>
+<aside><div class=logo>Finora</div><button data-view="Overview">Overview</button><button data-view="Transactions">Transactions</button><button data-view="Invoices">Invoices</button></aside>
+<article><div class=row><h2>Overview</h2><select aria-label="Reporting period"><option>Weekly</option><option selected>Monthly</option><option>Yearly</option></select></div>
+<div id=panel></div></article></main>
+<section id="features" aria-labelledby="tools-title">
+<h2 id="tools-title">Three tools for everyday finances</h2>
+<ul class="tools">
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 18l7-8 4 4 9-10M15 4h7v7"/></svg>
+<h3>Income Tracking</h3><p>Monitor earnings and cash flow.</p></li>
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 7V3L5 5a3 3 0 0 0-2 3v10a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1V8a1 1 0 0 0-1-1H4M21 11h-4a2.5 2.5 0 0 0 0 5h4"/></svg>
+<h3>Expense Management</h3><p>Understand where your money goes.</p></li>
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 12h8M8 16h5"/></svg>
+<h3>Smart Invoicing</h3><p>Create and track invoices.</p></li>
+</ul></section>
+<section id="pricing" aria-labelledby="pricing-title">
+<h2 id="pricing-title">Choose your plan</h2>
+<p>Monthly pricing in USD</p>
+<div class="plans">
+<div class="plan">
+<h3>Free</h3><p><strong>$0</strong> /month</p>
+<ul><li>5 invoices per month</li><li>1 team member</li><li>Basic reports</li><li>Email support</li></ul>
+<button aria-haspopup="dialog">Choose Free</button>
+</div>
+<div class="plan pro">
+<small>Recommended</small><h3>Pro</h3><p><strong>$19</strong> /month</p>
+<ul><li>50 invoices per month</li><li>3 team members</li><li>Advanced reports</li><li>Priority support</li></ul>
+<button aria-haspopup="dialog">Choose Pro</button>
+</div>
+<div class="plan">
+<h3>Business</h3><p><strong>$49</strong> /month</p>
+<ul><li>Unlimited invoices</li><li>10 team members</li><li>Advanced reports</li><li>Priority support</li></ul>
+<button aria-haspopup="dialog">Choose Business</button>
+</div>
+</div>
+</section>
+<dialog aria-labelledby="choice" aria-describedby="notice">
+<h2 id="choice"></h2>
+<p id="notice">This is a portfolio demo. No subscription was created and no payment is required.</p>
+<form method="dialog"><button class="primary">Back to plans</button></form>
+</dialog>
+<section id="faq" aria-labelledby="faq-title">
+<div>
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M10 3h4a8 8 0 0 1 0 16h-4l-6 3 1-5A8 8 0 0 1 10 3Z"/></svg>
+<h2 id="faq-title">Frequently asked questions</h2>
+<p>Plans, billing and account access.</p>
+</div>
+<div>
+<details open><summary>What’s included in the Free plan?</summary><p>Send up to 5 invoices a month, view basic reports and get email support. The Free plan is for one person.</p></details>
+<details><summary>Can I change plans later?</summary><p>Yes. Upgrade whenever you need more invoices or team members. Downgrades take effect at the start of your next billing cycle.</p></details>
+<details><summary>How does monthly billing work?</summary><p>Pro and Business renew monthly in US dollars. This demo shows your selection without asking for payment details or charging you.</p></details>
+<details><summary>Can I invite my team?</summary><p>Pro supports up to 3 people and Business supports up to 10, including the account owner.</p></details>
+<details><summary>What happens if I reach my invoice limit?</summary><p>You can still track existing invoices. To send more, wait until your next monthly reset or switch to a plan with a higher limit.</p></details>
+</div>
+</section>
+<footer><div class="logo">Finora</div><span>Independent portfolio concept by Shuaibu Hassan · Fictional data and plans</span><a href="#top">Back to top ↑</a></footer>
+<script>
+const $=s=>document.querySelector(s), money=n=>'$'+n.toLocaleString('en-US')
+const data={
+Weekly:['Mon Tue Wed Thu Fri Sat Sun',[23500,23300,24000,23800,24600,24500,24800],2100,800,[35,30,25,10]],
+Monthly:['Jan Feb Mar Apr May Jun',[8200,12100,14300,17100,19600,24800],8400,3200,[40,25,20,15]],
+Yearly:['2021 2022 2023 2024 2025 2026',[2800,7600,6600,11800,14600,24800],48600,38400,[45,20,15,20]]}
+let view='Overview'
+function render(){
+const period=$('select').value,[labels,values,income,expenses,shares]=data[period], names=labels.split(' ')
+$('#demo h2').textContent=view
+document.querySelectorAll('aside button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.view===view))
+const categories=['Operations','Software','Marketing','Other'],colors=['#047857','#10b981','#63d7ac','#a6efd5']
+const invoices=[['#1042','Paid',income*.6],['#1041','Paid',income*.4],['#1043','Pending',income/3]]
+if(view!=='Overview'){
+const invoice=view==='Invoices'
+const rows=invoice?invoices:[...invoices.slice(0,2).map(([id,,amount])=>['Invoice '+id,'Income',amount]),...categories.map((c,i)=>[c,'Expense',-expenses*shares[i]/100])]
+$('#panel').innerHTML='<p>'+period+' sample · USD</p><table><thead><tr><th>'+(invoice?'Invoice':'Description')+'</th><th>'+(invoice?'Status':'Type')+'</th><th>Amount</th></tr></thead><tbody>'+rows.map(([a,b,n])=>'<tr><td>'+a+'</td><td>'+b+'</td><td>'+(n<0?'−':'')+money(Math.abs(n))+'</td></tr>').join('')+'</tbody></table>'
+return}
+const min=period==='Weekly'?23000:0, max=period==='Weekly'?25000:30000
+const points=values.map((n,i)=>[100*i/(values.length-1),100*(max-n)/(max-min)])
+const path=points.map(p=>p.join(',')).join(' ')
+let stop=0
+const gradient=shares.map((s,i)=>colors[i]+' '+stop+'% '+(stop+=s)+'%').join(',')
+$('#panel').innerHTML=`
+<div class="stats">${['Balance','Income','Expenses'].map((s,i)=>`<section><span>${['◫','↗','↘'][i]}</span>${s}<b>${money([values.at(-1),income,expenses][i])}</b></section>`).join('')}</div>
+<div class="charts"><section><h3>Balance trend</h3>
+<div class="plot"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+<defs><linearGradient id="fill" x2="0" y2="1"><stop stop-color="#10b981" stop-opacity=".32"/><stop offset="1" stop-color="#10b981" stop-opacity=".02"/></linearGradient></defs>
+${[0,25,50,75,100].map(y=>`<path d="M0 ${y}H100" stroke="var(--line)" vector-effect="non-scaling-stroke"/>`).join('')}
+<polygon points="0,100 ${path} 100,100" fill="url(#fill)"/><polyline points="${path}" fill="none" stroke="var(--green)" stroke-width="3" vector-effect="non-scaling-stroke"/></svg>
+${[0,25,50,75,100].map(y=>`<span class="tick" style="top:${y}%">$${(max-y*(max-min)/100)/1000}k</span>`).join('')}
+${points.map(([x,y],i)=>`<button class="dot" style="left:${x}%;top:${y}%" aria-label="${names[i]} · ${money(values[i])}"></button><span class="label" style="left:${x}%">${names[i]}</span>`).join('')}
+<output hidden></output></div></section>
+<section><h3>Spending</h3><div class="ring" style="background:conic-gradient(${gradient})"><b id="total">${money(expenses)}</b></div>
+${categories.map((c,i)=>`<button class="key" style="--swatch:${colors[i]}">${c}<span>${shares[i]}%</span></button>`).join('')}</section></div>`
+function interactive(selector,show,hide){
+document.querySelectorAll(selector).forEach((el,i)=>{
+el.onpointerdown=el.onpointerenter=el.onfocus=el.onclick=()=>show(el,i)
+el.onpointerleave=e=>{if(e.pointerType==='mouse')hide()}
+el.onblur=hide
+})}
+interactive('.dot',(el,i)=>{const t=$('output');t.hidden=false;t.textContent=el.ariaLabel;t.style.left='clamp(38px,'+points[i][0]+'%,100% - 46px)';t.style.top=el.style.top},()=>$('output').hidden=true)
+interactive('.key',(_,i)=>$('#total').textContent=money(expenses*shares[i]/100),()=>$('#total').textContent=money(expenses))
+}
+document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>{view=b.dataset.view;render()})
+$('select').onchange=render
+document.querySelectorAll('.plan').forEach(plan=>{
+  plan.querySelector('button').onclick=()=>{
+    $('#choice').textContent=plan.querySelector('h3').textContent+' selected · '+plan.querySelector('strong').textContent+'/month'
+    $('dialog').showModal()
+  }
+})
+$('#theme').onclick=()=>{$('#theme').textContent=document.body.classList.toggle('dark')?'☀ Light mode':'☾ Dark mode'}
+render()
+</script></html>

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Orbitline — Fibre internet for Lagos</title>
+<meta name="description" content="Explore a fictional Lagos fibre network, compare three home plans and try a sample coverage check. Independent design project.">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body id="top">
+<header><div class="wrap bar">
+<a class="logo" href="#top">Orbitline</a>
+<button id="menu" aria-controls="links" aria-expanded="false">Menu ☰</button>
+<nav id="links" aria-label="Main"><a href="#plans">Plans</a><a href="#coverage">Coverage</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
+<a class="cta" href="#coverage">Check coverage</a>
+</div></header>
+<main>
+<section class="hero">
+<div class="wrap"><h1>Speed<br>without<br>limits<span>.</span></h1>
+<p>Fibre internet for Lagos.</p>
+<a class="cta arrow" href="#coverage">Check coverage</a></div>
+</section>
+<div class="benefits"><div class="wrap">
+<div><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 20C14 10 12 11 9 11a9 9 0 0 0 0 18c8 0 14-18 22-18a9 9 0 0 1 0 18c-4 0-7-3-11-9Z"/></svg><div><b>Unlimited data</b>Browse, stream and work without limits.</div></div>
+<div><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M23 14A10 10 0 0 1 35 2l-7 7 4 4 7-7a10 10 0 0 1-12 12L9 36a4 4 0 0 1-6-6ZM15 16 5 8 2 3l5 1 10 10m8 8 11 10a4 4 0 0 1-6 5L20 26"/></svg><div><b>Free installation</b>Professional setup at no extra cost.</div></div>
+<div><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M4 23v-4a16 16 0 0 1 32 0v10q0 8-14 8"/><rect x="3" y="19" width="8" height="12" rx="3"/><rect x="29" y="19" width="8" height="12" rx="3"/><path d="M18 37h5"/></svg><div><b>24/7 support</b>Get help any time, day or night.</div></div>
+</div></div>
+<section id="plans" class="wrap block">
+<h2>Choose your plan</h2><p>Unlimited home fibre. One monthly price.</p>
+<div class="plans">
+<article><div><h3>Home</h3>Everyday browsing and video calls.</div><strong>30 Mbps</strong><div><strong>₦15,000</strong>/month</div><button> Select plan </button></article>
+<article class="plus"><div><h3>Plus</h3>Streaming and working from home.</div><strong>75 Mbps</strong><div><strong>₦25,000</strong>/month</div><button>Select plan</button></article>
+<article><div><h3>Pro</h3>Gaming and streaming on multiple devices.</div><strong>150 Mbps</strong><div><strong>₦40,000</strong>/month</div><button>Select plan</button></article>
+</div></section>
+<section id="coverage" class="block"><div class="wrap">
+<h2>Check coverage</h2><p>Choose a Lagos neighbourhood on the map or from the list. Coverage is simulated.</p>
+<div class="pair">
+<div class="map" role="group" aria-label="Illustrative Lagos coverage map">
+<svg viewBox="0 0 600 360" preserveAspectRatio="none" aria-hidden="true">
+<defs>
+<pattern id="roads" width="108" height="78" patternUnits="userSpaceOnUse" patternTransform="rotate(-28)"><path d="M0 0H108V78H0Z M35 0V78M65 0V78M0 22H108M0 50H108M18 50V78M85 22V50" stroke="#104369" stroke-width=".8" fill="none"/></pattern>
+<pattern id="blocks" width="68" height="50" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path d="M0 0H68V50H0Z M22 0V50 M0 18H68M44 18V50" stroke="#165176" stroke-width=".8" fill="none"/></pattern>
+</defs>
+<rect width="100%" height="100%" fill="url(#roads)"/>
+<path d="M0 0H156L258 188 347 251 300 360H0ZM376 0H600V210Z" fill="#05182d"/>
+<path d="M0 0H156L258 188 347 251 300 360H0ZM376 0H600V210Z" fill="url(#blocks)"/>
+<path d="M0 148Q144 160 209 75T392 0 M40 0L203 247 438 310 M0 281 Q117 207 322 215 M126 0L256 185 447 309M100 360L340 0M470 0L358 220" stroke="#1385ae" fill="none" stroke-width="1.5"/>
+<path d="M259 0Q248 59 303 80T323 153L300 207 355 232 440 199 502 219 600 162V260L480 278 398 272 315 287 267 254 280 194 298 117 255 81 244 0ZM0 360V337L180 320 262 350 390 318 600 300V360" fill="#020c1b" stroke="#035983"/>
+<path d="M201 222L413 310 600 280 M281 281L344 175 453 54" stroke="#22a1be" fill="none"/>
+</svg>
+<span>Lagos</span>
+<button style="left:21%;top:24%">Ikeja</button><button style="left:71%;top:21%">Ikorodu</button><button style="left:34%;top:58%">Yaba</button><button style="left:54%;top:80%">Ikoyi</button><button style="left:83%;top:74%">Lekki</button>
+</div>
+<form id="check">
+<label for="area">Where do you need fibre?</label>
+<select id="area" required><option value="">Choose an area</option><option>Ikeja</option><option>Ikorodu</option><option>Yaba</option><option>Ikoyi</option><option>Lekki</option><option>Other area</option></select>
+<div id="selection" hidden></div>
+<button class="cta arrow">Check coverage</button>
+<div role="status" id="result"></div>
+<a id="next" hidden href="#contact">Continue to enquiry →</a>
+</form></div></div></section>
+<div class="wrap pair block lower">
+<section id="faq"><h2>FAQs</h2><p>Quick answers about home fibre.</p>
+<details><summary>How long does installation take?</summary><p>Allow 2–5 working days after your address is confirmed. Standard router setup is included.</p></details>
+<details><summary>Is data unlimited?</summary><p>Yes. All three home plans include unlimited monthly data. The speed and monthly price vary by plan.</p></details>
+<details><summary>Can I change plans?</summary><p>Yes. Choose another plan and request a change for your next monthly billing cycle.</p></details>
+<details><summary>Can I order service here?</summary><p>Orbitline is a fictional provider. You can try the coverage checker and enquiry form, but no orders or payments are processed.</p></details>
+</section>
+<section id="contact"><h2>Get in touch</h2><p>Try the form with sample details. Nothing is sent or saved.</p>
+<form id="enquiry" autocomplete="off">
+<div id="context" hidden></div>
+<label>Name<input id="person" required maxlength="70" placeholder="Your name" pattern=".*\S.*"></label>
+<label>Email<input type="email" required placeholder="name@example.com"></label>
+<label>Message<textarea required rows="4" maxlength="800" placeholder="How can we help?"></textarea></label>
+<button class="cta arrow">Send message</button>
+</form>
+<div id="done" tabindex="-1" hidden><h3>Demo complete</h3><p>Your message passed the form checks. No details were sent and no order was placed.</p><button>Try again</button></div>
+</section></div></main>
+<footer><div class="wrap">
+<svg viewBox="0 0 1000 142" aria-hidden="true"><text x="0" y="125" textLength="998" lengthAdjust="spacingAndGlyphs">ORBITLINE</text></svg>
+<div class="bar"><a class="logo" href="#top">Orbitline</a><nav aria-label="Footer"><a href="#plans">Plans</a><a href="#coverage">Coverage</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav><small>Independent portfolio concept<br>by Shuaibu Hassan</small></div>
+</div></footer></body></html>
