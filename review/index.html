@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Interface Review Lab — Shuaibu Hassan</title>
+<link rel="stylesheet" href="lab.css"><script defer src="lab.js"></script></head>
+<body>
+<header><div class="wrap flex"><a href="../index.html#work">← Portfolio</a><strong><i></i> Interface Review Lab</strong><a href="#review">Your verdict ↓</a></div></header>
+<main class="wrap">
+<div class="intro"><div><small>01 / INTERACTION STUDY</small><h1>One task. Two interfaces.</h1></div>
+<div class="modes"><label><input id="compact" type="checkbox"> Phone width</label><label><input id="reduce" type="checkbox"> Reduce motion</label></div></div>
+<p class="brief">Reserve <b>two tickets</b> for the <b>18:00</b> show in both previews. Check the total, then try changing the time.</p>
+<div id="previews"></div>
+<form id="review">
+<div class="flex"><h2>Your verdict</h2><span id="progress" role="status">0 of 6 criteria</span></div>
+<p>Pick the stronger version for each criterion. A tie is fine. The final choice is yours, regardless of the tally.</p>
+<div id="criteria"></div>
+<div class="fields"><label>Which version works better?
+<select id="winner" required><option value="">Choose one</option><option>A</option><option>B</option><option>Tie</option></select></label>
+<label>Would you release it?
+<select id="release" required><option value="">Choose a decision</option><option>Ready to release</option><option>Revise first</option><option>Neither is ready</option></select></label></div>
+<label>Evidence and trade-off<textarea id="why" required rows="3" placeholder="What happened when you changed the time? How did the two designs differ?"></textarea></label>
+<label>First improvement and how you’d test it<textarea id="fix" required rows="2" placeholder="Describe one change and the behaviour you’d expect."></textarea></label>
+<div class="flex"><button class="export">Download my review ↓</button><span id="status" role="status">Private to this tab. Download before leaving.</span></div>
+</form></main>
+<footer class="wrap">© 2026 Shuaibu Hassan · Interface Review Lab<br> Fictional event. No bookings, payments or submissions.</footer></body></html>
