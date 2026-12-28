@@ -26,5 +26,7 @@ document.querySelectorAll('[data-book]').forEach(el=>el.onclick=e=>{
 document.querySelectorAll('.filters button').forEach(btn=>btn.onclick=()=>{
  document.querySelectorAll('.filters button').forEach(b=>b.setAttribute('aria-pressed',String(btn===b)))
  document.querySelectorAll('.ItemList').forEach(card=>card.hidden=btn.textContent!=='All'&&btn.textContent!==card.dataset.kind)
+ const shown = document.querySelectorAll('.ItemList:not([hidden])').length
+ document.querySelector('#menu-count').textContent = btn.textContent + ' · ' + shown + (shown === 1 ? ' item' : ' items')
 })
 document.querySelectorAll('.photos button').forEach(btn=>btn.onclick=()=>{pop('BakersBites gallery','<img alt="Café gallery detail">');modal.querySelector('img').src=btn.firstElementChild.src})

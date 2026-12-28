@@ -65,3 +65,5 @@ article{padding:16px}.row{gap:10px}
 footer div{font-size:14px}footer div a+a{padding-left:10px;margin-left:10px}
 .big{font-size:11vw;gap:4px}
 }
+
+.skip{position:absolute;top:-120px;background:white;padding:12px;z-index:10}.skip:focus{top:12px}footer div,.links{flex-wrap:wrap;row-gap:14px}.case h1{font-size:clamp(42px,7.6vw,104px)}.case li+li{margin-top:.6em}.case ol{padding-left:1.3em;margin-top:0}
