@@ -21,6 +21,15 @@ async function check(browser, width) {
     }
     const overflow = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)
     if (overflow > 1) errors.push(file + ' overflows by ' + overflow)
+    if (file === 'index.html') {
+      await page.locator('a[href="#contributions"]').click()
+      const merged = page.locator('#contributions .merged')
+      assert.equal(await merged.locator('.merge-label').count(), 2)
+      assert.deepEqual(await merged.locator('a').evaluateAll(nodes => nodes.map(a => a.href)), [
+        'https://github.com/nenuadrian/smollerGraph/pull/33',
+        'https://github.com/sruja-ai/sruja/pull/1226'
+      ])
+    }
     if (file === 'language.html') {
       assert.equal(await page.locator('details').count(), 3)
       await page.locator('summary').first().press('Enter')

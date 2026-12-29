@@ -74,6 +74,10 @@ footer div{font-size:14px}footer div a+a{padding-left:10px;margin-left:10px}
 .patches>div{padding-top:22px;border-top:3px solid var(--blue)}
 .patches h3{font-size:28px;letter-spacing:-.04em}
 .patches a{display:block;margin-top:10px}
+.patches.merged>div{display:flex;flex-direction:column;background:#f3f5f8;padding:clamp(20px,3vw,36px);border:0;border-radius:12px}
+.merge-label{color:#126044;font-size:15px;font-weight:650;margin-bottom:16px}
+.merged h3{font-size:clamp(28px,3vw,38px)}
+.merged a{margin-top:auto;padding-top:8px}
 .case details{margin-bottom:22px}
 .case summary{cursor:pointer;color:var(--blue);font-weight:600}
 .case code{overflow-wrap:anywhere}

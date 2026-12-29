@@ -7,7 +7,7 @@
 <section class="hero"><h1>Shuaibu Hassan <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 1V99M8 26L92 74M8 74L92 26" stroke="currentColor" stroke-width="19"/></svg></h1>
 <p>Independent Web Designer &amp; Developer <span>|</span> Digital Content Creator</p>
 <div class="city"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22S4 14 4 9a8 8 0 0 1 16 0c0 5-8 13-8 13Z"/><circle cx="12" cy="9" r="3"/></svg>Lagos, Nigeria · Native Yoruba speaker</div>
-<div class="work-nav"><a class="btn" href="#work">View my work ↓</a><a href="language.html">Yoruba review sample ↗</a><a href="#contributions">Open source ↓</a></div></section>
+<div class="work-nav"><a class="btn" href="#work">View my work ↓</a><a href="#contributions">Merged contributions ↓</a><a href="language.html">Yoruba review sample ↗</a></div></section>
 <section id="work" tabindex="-1"><h2>Selected work</h2><div class="sub"><span>Independent projects</span><a href="Case-studies.pdf" download>Download all five case studies ↓</a></div>
 <article><div class="row"><span class="num">01</span><h3>Finora</h3><span class="type">Finance dashboard</span><div class="links"><a href="finora/index.html">Open demo ↗</a><a href="finora.html">Read case study ↗</a></div></div>
 <p>I compared three layouts and chose a centred dashboard that groups balance, income and expenses above the charts. Try switching the reporting period or opening the invoice list.</p><a class="preview" href="finora/index.html"><img width="1280" height="920" src="finora.png" alt="Explore the Finora demo"></a></article>
@@ -22,10 +22,23 @@
 </section>
 <section id="contributions">
 <h2>Open source</h2>
-<p>Selected pull requests. Each link shows the proposed changes, tests and current review status.</p>
+<div class="patches merged">
+<div>
+<span class="merge-label">Merged · 29 Dec 2026</span>
+<h3>smollerGraph</h3>
+<p>Pressing Enter in node search could reload the page and erase query history. I fixed the reload and added keyboard controls for selecting suggestions and rerunning queries. The maintainer tested both flows before merging.</p>
+<a href="https://github.com/nenuadrian/smollerGraph/pull/33">View smollerGraph #33 ↗</a>
+</div>
+<div>
+<span class="merge-label">Merged · 29 Dec 2026</span>
+<h3>Sruja</h3>
+<p>I removed nested buttons from the QuickAdd picker while keeping selection and drag controls working. During review, the maintainer added fixes for keyboard focus and styling, along with regression tests.</p>
+<a href="https://github.com/sruja-ai/sruja/pull/1226">View Sruja #1226 ↗</a>
+</div>
+</div>
+<h3>Other submissions</h3>
 <div class="patches">
 <div><h3>Language review</h3><p>I reviewed the Yoruba and Nigerian Pidgin wording for three helpdesk requests. The tests check which article each request reaches, including when Yoruba marks are missing.</p><a href="language.html">See the labelled examples →</a><a href="https://github.com/Sharif899/voicehelpdesk/pull/2">VoiceHelpdesk #2 ↗</a></div>
-<div><h3>Keyboard navigation</h3><p>Pressing Enter could reload a graph and erase query history. This change keeps the graph open and lets people choose suggestions and rerun queries from the keyboard.</p><a href="https://github.com/nenuadrian/smollerGraph/pull/33">smollerGraph #33 ↗</a></div>
 <div><h3>Accessible tables</h3><p>Three tables needed names. The proposed React change adds native captions and keeps wide tables scrollable inside their containers on mobile.</p><a href="https://github.com/ethiorhq/welcomescore/pull/14">WelcomeScore #14 ↗</a></div>
 </div>
 </section>

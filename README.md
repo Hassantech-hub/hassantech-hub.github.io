@@ -4,6 +4,11 @@
 
 Five independent HTML, CSS and JavaScript demos explore how people compare options and make decisions. The sample data is fictional. The demos do not process real bookings, orders or payments.
 
+## Merged contributions
+
+- [smollerGraph #33](https://github.com/nenuadrian/smollerGraph/pull/33) — Preserve query history and support keyboard navigation in search and history.
+- [Sruja #1226](https://github.com/sruja-ai/sruja/pull/1226) — Remove nested buttons in QuickAdd results. The maintainer contributed focus and styling fixes before merging.
+
 ## Explore the work
 
 | Demo | What to try | Design notes |
