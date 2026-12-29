@@ -24,8 +24,10 @@ async function check(browser, width) {
     if (file === 'index.html') {
       await page.locator('a[href="#contributions"]').click()
       const merged = page.locator('#contributions .merged')
-      assert.equal(await merged.locator('.merge-label').count(), 2)
+      assert.equal(await merged.locator('.merge-label').count(), 3)
       assert.deepEqual(await merged.locator('a').evaluateAll(nodes => nodes.map(a => a.href)), [
+        new URL('language.html', page.url()).href,
+        'https://github.com/Sharif899/voicehelpdesk/pull/2',
         'https://github.com/nenuadrian/smollerGraph/pull/33',
         'https://github.com/sruja-ai/sruja/pull/1226'
       ])

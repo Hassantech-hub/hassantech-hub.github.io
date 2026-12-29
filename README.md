@@ -6,6 +6,7 @@ Five independent HTML, CSS and JavaScript demos explore how people compare optio
 
 ## Merged contributions
 
+- [VoiceHelpdesk #2](https://github.com/Sharif899/voicehelpdesk/pull/2) — Reviewed Yoruba and Nigerian Pidgin wording and added nine text-routing tests, including three Yoruba inputs without diacritics.
 - [smollerGraph #33](https://github.com/nenuadrian/smollerGraph/pull/33) — Preserve query history and support keyboard navigation in search and history.
 - [Sruja #1226](https://github.com/sruja-ai/sruja/pull/1226) — Remove nested buttons in QuickAdd results. The maintainer contributed focus and styling fixes before merging.
 

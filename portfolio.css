@@ -81,3 +81,5 @@ footer div{font-size:14px}footer div a+a{padding-left:10px;margin-left:10px}
 .case details{margin-bottom:22px}
 .case summary{cursor:pointer;color:var(--blue);font-weight:600}
 .case code{overflow-wrap:anywhere}
+
+.patches.merged > .voice{grid-column:1/-1}
