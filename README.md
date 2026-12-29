@@ -2,6 +2,8 @@
 
 [Portfolio](https://hassantech-hub.github.io/) · [CV](https://hassantech-hub.github.io/Shuaibu-Hassan-CV.pdf) · [Case studies](https://hassantech-hub.github.io/Case-studies.pdf)
 
+[Loom](https://hassantech-hub.github.io/loom/) is an interactive WebGL study with adjustable geometry, keyboard rotation and a static fallback.
+
 Five independent HTML, CSS and JavaScript demos explore how people compare options and make decisions. The sample data is fictional. The demos do not process real bookings, orders or payments.
 
 ## Merged contributions

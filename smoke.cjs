@@ -12,7 +12,7 @@ async function check(browser, width) {
   page.on('pageerror', e => errors.push(e.message))
   const pages = ['index.html', 'language.html', 'review.html', 'finora.html', 'orbitline.html', 'maxbank.html',
     'bakersbites.html', 'finora/index.html', 'orbitline/index.html', 'maxbank/index.html',
-    'bakersbites/index.html', 'review/index.html']
+    'bakersbites/index.html', 'review/index.html','loom/index.html']
   for (const file of pages) {
     await page.goto(pathToFileURL(path.join(__dirname,file)).href)
     const links = await page.locator('a[href]').evaluateAll(nodes => nodes.map(a => a.href))
@@ -89,7 +89,7 @@ async function check(browser, width) {
   }
   await page.close()
   assert.deepEqual(errors,[])
-  console.log(width + 'px passed: 12 pages and 5 demo flows')
+  console.log(width + 'px passed: 13 pages and 5 demo flows')
 }
 async function main() {
   const browser = await chromium.launch({channel:process.env.BROWSER_CHANNEL || undefined})
