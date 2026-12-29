@@ -31,3 +31,7 @@ node smoke.cjs
 The tests use isolated browser pages at 390 and 1280 pixels wide. They check local link destinations, horizontal overflow, JavaScript errors and a main interaction in each demo. Set the environment variable `BROWSER_CHANNEL` to `chrome` to use installed Chrome instead of downloaded Chromium.
 
 For manual review, try keyboard navigation, enlarged text and a screen reader. The automated checks do not establish usability with real participants or conformance with accessibility standards.
+
+## Language review
+
+[Review the nine labelled inputs](https://hassantech-hub.github.io/language.html) or download [the CSV](caller-intents.csv). The sample uses synthetic text from [VoiceHelpdesk #2](https://github.com/Sharif899/voicehelpdesk/pull/2). Language codes are yo for Yoruba and pcm for Nigerian Pidgin. The article field identifies the intended help topic. Plain Yoruba variants share the same intent as the marked text.

@@ -67,3 +67,13 @@ footer div{font-size:14px}footer div a+a{padding-left:10px;margin-left:10px}
 }
 
 .skip{position:absolute;top:-120px;background:white;padding:12px;z-index:10}.skip:focus{top:12px}footer div,.links{flex-wrap:wrap;row-gap:14px}.case h1{font-size:clamp(42px,7.6vw,104px)}.case li+li{margin-top:.6em}.case ol{padding-left:1.3em;margin-top:0}
+
+.work-nav{display:flex;align-items:center;gap:18px 28px;flex-wrap:wrap;font-size:16px}
+#contributions{margin-top:80px}
+.patches{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(290px,100%),1fr));gap:30px;margin:34px 0}
+.patches>div{padding-top:22px;border-top:3px solid var(--blue)}
+.patches h3{font-size:28px;letter-spacing:-.04em}
+.patches a{display:block;margin-top:10px}
+.case details{margin-bottom:22px}
+.case summary{cursor:pointer;color:var(--blue);font-weight:600}
+.case code{overflow-wrap:anywhere}

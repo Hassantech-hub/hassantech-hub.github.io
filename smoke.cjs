@@ -10,7 +10,7 @@ async function check(browser, width) {
   page.setDefaultTimeout(3500)
   const errors = []
   page.on('pageerror', e => errors.push(e.message))
-  const pages = ['index.html', 'review.html', 'finora.html', 'orbitline.html', 'maxbank.html',
+  const pages = ['index.html', 'language.html', 'review.html', 'finora.html', 'orbitline.html', 'maxbank.html',
     'bakersbites.html', 'finora/index.html', 'orbitline/index.html', 'maxbank/index.html',
     'bakersbites/index.html', 'review/index.html']
   for (const file of pages) {
@@ -21,6 +21,13 @@ async function check(browser, width) {
     }
     const overflow = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)
     if (overflow > 1) errors.push(file + ' overflows by ' + overflow)
+    if (file === 'language.html') {
+      assert.equal(await page.locator('details').count(), 3)
+      await page.locator('summary').first().press('Enter')
+      assert.ok(await page.locator('details p').first().isVisible())
+      assert.equal(await page.locator('[lang="yo"]').count(), 6)
+      assert.equal(await page.locator('[lang="pcm"]').count(), 3)
+    }
     if (file === 'finora/index.html') {
       await page.locator('a[data-view="Invoices"]').click()
       await page.locator('table').waitFor()
@@ -71,7 +78,7 @@ async function check(browser, width) {
   }
   await page.close()
   assert.deepEqual(errors,[])
-  console.log(width + 'px passed: 11 pages and 5 demo flows')
+  console.log(width + 'px passed: 12 pages and 5 demo flows')
 }
 async function main() {
   const browser = await chromium.launch({channel:process.env.BROWSER_CHANNEL || undefined})
