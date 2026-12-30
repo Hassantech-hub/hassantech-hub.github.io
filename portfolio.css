@@ -83,3 +83,9 @@ footer div{font-size:14px}footer div a+a{padding-left:10px;margin-left:10px}
 .case code{overflow-wrap:anywhere}
 
 .patches.merged > .voice{grid-column:1/-1}
+
+.sky-panel{display:grid;grid-template-columns:1.6fr 1fr;align-items:center;gap:6%;border-radius:18px;padding:5%;background:#e2edf6;color:#101827}
+.sky-panel strong{display:block;font-size:clamp(30px,4vw,56px);line-height:1.05;letter-spacing:-.05em}
+.sky-panel p{color:#283f53;margin:1.1em 0;max-width:50ch}
+.sky-panel img{max-width:285px;margin:auto;border:7px solid #101827;border-radius:28px;box-shadow:0 15px 30px #10182730}
+@media(max-width:720px){.sky-panel{grid-template-columns:1fr;gap:28px;padding:7%}}

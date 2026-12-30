@@ -43,3 +43,5 @@ For manual review, try keyboard navigation, enlarged text and a screen reader. T
 ## Language review
 
 [Review the nine labelled inputs](https://hassantech-hub.github.io/language.html) or download [the CSV](caller-intents.csv). The sample uses synthetic text from [VoiceHelpdesk #2](https://github.com/Sharif899/voicehelpdesk/pull/2). Language codes are yo for Yoruba and pcm for Nigerian Pidgin. The article field identifies the intended help topic. Plain Yoruba variants share the same intent as the marked text.
+
+[Skyline NG](https://hassantech-hub.github.io/skyline/) uses React Native, TypeScript and Open-Meteo. The [source and automated checks](https://github.com/Hassantech-hub/skyline-ng) live in a separate repository. The skyline directory contains the web export with a relative script path for GitHub Pages.
