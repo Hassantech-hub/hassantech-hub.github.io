@@ -19,83 +19,90 @@ endobj
 <<
 /A <<
 /S /URI /Type /Action /URI (mailto:officemail0102024@gmail.com)
->> /Border [ 0 0 0 ] /Rect [ 44 700 188.81 713 ] /Subtype /Link /Type /Annot
+>> /Border [ 0 0 0 ] /Rect [ 44 713 188.81 726 ] /Subtype /Link /Type /Annot
 >>
 endobj
 5 0 obj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://hassantech-hub.github.io/)
->> /Border [ 0 0 0 ] /Rect [ 222 700 263.11 713 ] /Subtype /Link /Type /Annot
+>> /Border [ 0 0 0 ] /Rect [ 222 713 263.11 726 ] /Subtype /Link /Type /Annot
 >>
 endobj
 6 0 obj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://www.linkedin.com/in/shuaibu-hassan-98a6b3267/)
->> /Border [ 0 0 0 ] /Rect [ 290 700 331.12 713 ] /Subtype /Link /Type /Annot
+>> /Border [ 0 0 0 ] /Rect [ 290 713 331.12 726 ] /Subtype /Link /Type /Annot
 >>
 endobj
 7 0 obj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://github.com/Hassantech-hub)
->> /Border [ 0 0 0 ] /Rect [ 356 700 389.33 713 ] /Subtype /Link /Type /Annot
+>> /Border [ 0 0 0 ] /Rect [ 356 713 389.33 726 ] /Subtype /Link /Type /Annot
 >>
 endobj
 8 0 obj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://hassantech-hub.github.io/Case-studies.pdf)
->> /Border [ 0 0 0 ] /Rect [ 418 700 500.82 713 ] /Subtype /Link /Type /Annot
+>> /Border [ 0 0 0 ] /Rect [ 418 713 500.82 726 ] /Subtype /Link /Type /Annot
 >>
 endobj
 9 0 obj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://github.com/nenuadrian/smollerGraph/pull/33)
->> /Border [ 0 0 0 ] /Rect [ 44 561 353.9825 575.5 ] /Subtype /Link /Type /Annot
+>> /Border [ 0 0 0 ] /Rect [ 44 576 353.9825 590.5 ] /Subtype /Link /Type /Annot
 >>
 endobj
 10 0 obj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://github.com/sruja-ai/sruja/pull/1226)
->> /Border [ 0 0 0 ] /Rect [ 44 505 226.827 519.5 ] /Subtype /Link /Type /Annot
+>> /Border [ 0 0 0 ] /Rect [ 44 522 226.827 536.5 ] /Subtype /Link /Type /Annot
 >>
 endobj
 11 0 obj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://github.com/Sharif899/voicehelpdesk/pull/2)
->> /Border [ 0 0 0 ] /Rect [ 44 449 308.592 463.5 ] /Subtype /Link /Type /Annot
+>> /Border [ 0 0 0 ] /Rect [ 44 468 308.592 482.5 ] /Subtype /Link /Type /Annot
 >>
 endobj
 12 0 obj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://hassantech-hub.github.io/finora/)
->> /Border [ 0 0 0 ] /Rect [ 44 365 79.144 379.5 ] /Subtype /Link /Type /Annot
+>> /Border [ 0 0 0 ] /Rect [ 44 386 79.144 400.5 ] /Subtype /Link /Type /Annot
 >>
 endobj
 13 0 obj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://hassantech-hub.github.io/orbitline/)
->> /Border [ 0 0 0 ] /Rect [ 44 324 91.288 338.5 ] /Subtype /Link /Type /Annot
+>> /Border [ 0 0 0 ] /Rect [ 44 347 91.288 361.5 ] /Subtype /Link /Type /Annot
 >>
 endobj
 14 0 obj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://hassantech-hub.github.io/review/)
->> /Border [ 0 0 0 ] /Rect [ 44 283 158.402 297.5 ] /Subtype /Link /Type /Annot
+>> /Border [ 0 0 0 ] /Rect [ 44 308 158.402 322.5 ] /Subtype /Link /Type /Annot
 >>
 endobj
 15 0 obj
 <<
+/A <<
+/S /URI /Type /Action /URI (https://hassantech-hub.github.io/micro1-interview.jpg)
+>> /Border [ 0 0 0 ] /Rect [ 44 53 307.461 67 ] /Subtype /Link /Type /Annot
+>>
+endobj
+16 0 obj
+<<
 /Annots [ 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 
-  14 0 R ] /Contents 19 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 18 0 R /Resources <<
+  14 0 R 15 0 R ] /Contents 20 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 19 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >> /Rotate 0 
   /Trans <<
@@ -103,31 +110,31 @@ endobj
 >> /Type /Page
 >>
 endobj
-16 0 obj
-<<
-/PageMode /UseNone /Pages 18 0 R /Type /Catalog
->>
-endobj
 17 0 obj
 <<
-/Author (Shuaibu Hassan) /CreationDate (D:20261229013746-08'00') /Creator (anonymous) /Keywords () /ModDate (D:20261229013746-08'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (unspecified) /Title (Shuaibu Hassan | Web design and interface evaluation) /Trapped /False
+/PageMode /UseNone /Pages 19 0 R /Type /Catalog
 >>
 endobj
 18 0 obj
 <<
-/Count 1 /Kids [ 15 0 R ] /Type /Pages
+/Author (Shuaibu Hassan) /CreationDate (D:20261231052021-08'00') /Creator (anonymous) /Keywords () /ModDate (D:20261231052021-08'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (unspecified) /Title (Shuaibu Hassan | Web design and interface evaluation) /Trapped /False
 >>
 endobj
 19 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2304
+/Count 1 /Kids [ 16 0 R ] /Type /Pages
+>>
+endobj
+20 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2406
 >>
 stream
-Gau0D?#Sc5'n+E3\A/*`DNW?347ZT=Nfrq8o<G_[dfoH!Q=u*g=]@u7*WuB2HS;?8hKCr:=uAS[;6n.#bB(umQQE[3l^;7k"8K*TT5Hd\Hrt='$_7j[$V8kcNgof0'S,4Lq,'*Pa1#PY>aS$/#g=MZEd@klHi;^:&?`/[=RY1'<S9+3l/3f8RajX>q?sD)qR.9Sd"%"EjP)KK6Su]nc?[=t:q,q^Dr@(";:Jje?gr0`/(ri@qulLGa%J?`eh)=hdQOWled=D?'Lp5$TE<162CLdJTGFVjq@`3b_3JDY5Q@Os4\iNMn=*D5L4O5%HR<_1h6\daThG1ZLITB;f,DK1$4]rsMn8]^a$0ZcI13C@:L%fNK9P6@:!TNs)PI*2VAgA>Ek<&(h_A!=T'O";ppYhZ:*t1'Qu%%piIhd_/o(8Y%sHkW$/RRm$<I0?:>beA5Tch;\$?We(bGOk_WAghj,J_-igt*@7/b@$Gs)_)Gltki!mgE7;.'Q)I"HJkg5k'%(b#9o!L6?K+;b8]kTqTQ2amV'Bb%`AEl%E6MO@NX^;tGfA5LXeT="-RDZMK>F>:J$V3(]T0jW('4?^`P\A8:SjWl5`0)hIGoKsHi!lT(Hi(u>qX@MuQ`d(>/A,E^W`F35[I95*&]\:*_];C`]Se'<&n#1ndRf!@;pG',G*Zc'JW3g&LAfS<]a<<KL&9*LresbfCi#=7OY(<9W/%uht!2Vfn?JoCo1t6=p$J'629>5K*mKhgR*h\OBiE<44J&U=o4t:Bp<]G][E7n2]DRjPMim:Z+7eKiQjffIWX##;f0']Q<4&^1Df?$W60c;m^4`F`F7S8hhO:?V)42]SIqcKW30'$<L]M5TgiA&#q^Nt-.,1U<:pZpr=_p`r2E5*=,p*fHW[aWo6oC*L'7r`3]lCG"+Y&4ti8pH,t'$Gc:Ha_(]BNc(`B7AW,VXbN1r*(Is6d:KtTCa`CS4V^1B)%\)I?baK)#'9OMQ],IXS&*_X9;u4;O+YO<Hn[crM/E<#c5m=k9D*,;Y2?ZJLA^)hANAf7Y5>\+cep57DZCj#96-9''mU!F;/s(2cC&2`<[]HF.meECQi.LdSsk\iI+=uXu>/<oc1D4d^S87[2DTrfBD0s)R!-7Ku#js8%1q2=E9/4@9H'kBd5+T*f!\1NQEOBBK,l?1E(rRQodGE']7"q/pN?`M#TA=gX7jGR/P`qm!5$u4EX`!?6)XhHI@o-W]d>5-,>F\jGF\N2Kc'2V&`[!bCZtmmUudi(B:V]YWPG">FBV7MKO9I#StflUP'eo3UF7*nD_NI*_*S!J!+JF5Othj.e*r9I'`CWP9ri6f<4(0j9T6L!Q)o(/T;@NReUJO%KV1N6i\]D(e-*kJj.bQ.':R`.2@.Q)cdp?)FFuds4ZHu,8i2FJ/+pE=M_73[V%uV0cn+E^8Dm9!hO83PjDRYdRu,t=bW^^Qb4mb5IE2>DS"D6&UkA#JtYFSRW6Le(*]7Bkou\#Z%.7O=T2d\s#OH1Dsu'bc0s9Knn*a_D4,jAVk42nZ64G_D0.[6,n&_h3f.#i2OKFh9PSZ,EP-`S$5\?Y7>uPjP4u#F1L8^D>-Xiu'd[l8\G?Y+'gq\g[Mfq&SQ1,\<4k-%h4Uhee^$iuio$)O/WcpNK_[oN7#RMOLW@i@opp=EY/CagM5<<0PA<$UIOd=irTb[Z1aZs)H#"lWq>ded.RjRa_ltT$PEe7W2G%e0%7ZAMTCc0;CrM]O*35p@d0hk:5r:5&WQ1&4-cAEId3u9lqdc,frjb25P9&L\o$E;i7_3</Sg6':p?0#/nq5Kuo_'R!15tm$P%'HO8Ub?Tde*B^:>U9-q!Yd`56uW/TsKlm7c1ODo:,*th1ihkCjNKC_j1FRVNK01IBsMi`g<*u>tk5^m@lOb8\>/1!46GHm!<0iD5_^1BOFP)E(QU0a/\"(aKEf/=<VB<d!""ebb8Pq?hap64;X6LfMu^nn[95oQ_QlCX;<k(V+)/2XI44>Vn$E3&=^HLe[!nMB@t)6`X4B-Pl5lRpAq0?Yii5fJd8UmBR+SFFX;2>q14MpgR7qZ$Yu?![B*nY*0Dg+LjHMfP!l(b3t-G8OA@(F`?:)/d=q_eF2dOd!LS\Ao8)<;Oc#)I)4kK;35'd09h@.f\#b%H0,?qOD@c&neI+DW8M>C>29kkpk`LXpWT9*+*N\>14ch(i27dO_Wf(%R4IJ*@7*?1ad"AQl9c/HUYi:X6dnt>QD$k_sh^pHh[TZt.m42G5D`udZIL5DHOTfSi*3%Z)'N&@]Z1#*f(i-)UWFa9P[EcS,+)f)-;?~>endstream
+Gau0DgMZ%2&q/)-'[XX'As([.C<LP]G*K@H*%,5Xh)iEbck:3#,Dd=:ZJ30Dr)Sr;iPG52U0XmRaLYL5;=W/8;tRlE5L4/p'&^Y3I_PKjo3ns-06BP5/0NVN3H"0g;#lV8p7lR.Nc1!/rlX$U6XXd<iq"aHhWpaSL+nWtfTbmc3cCG=[d]Dnc)RCDo*%%%HeSg4BL%QIptI$PHo&XPb';0N;`4'4DrHFdZ*1Zh+)pti$X)LRr!`'Oa&BH><Xo$HOom4<ed0q6'Lp5$TE<162Q1"m5V:Vpl>'LZ4]d49If;p.,n>1Xn@MZeQ@Z2!HR<^feYLn86KdjYO0t-4Xu1f@"WX@b(=iDFTDf1>jGtMg3,uXR#b2a@DL<<bf)Ya[0YNU".<dk9nrejHoj$DI_nY[)^e&,5L;?o7=&'UKnZ&n@%&!eWNq'D8-t*!<iUhQu%.mDsAg[s0qn]S!+C+moE4ga@:#%P-KrCSg2QqGD1/B#p6/Xbp57">5)P(<mM<8<[m0CejDa;8T-O9nW'mfBfe1FN^AX\6hg.ZJAP@EZOKJ.@O-gh_VmjIKNN\%tGOt<KR=TZ]0*g>,:_;.bCYo?Au:eltti8XJVTFYHf#r!:<":f!qp,Z`fBq4?S*O]megh>adCu87$2(s.AH!(sS`3Xn2q]1r@c\(-7i',-rhSZ,J)O5J:boDFg'lqC>$N^f8b=WFRNdRlr__j-4CrHp:+!Ht@3!_VuQ%k/:`1Ah+R[f]Sgn-i:e-"4J00F).n?3ZK`<V+agBpGiC+efRaXt]).1UL:.TCo:=U$rbYppKej.b7!<LT(\?74!o`+7Nkk/_fO>:E/+6.YZ9mIX?S=0T7o`:qC=0"HOga(5!prU@0\Wm;`PS(7GSdq8T`>k_WQKK(O;C%&0Lp^5cNYq;TZPXWF=SRQ^Omr268q(M*Meu9:)A&@ua:Ktq?p-O=[X5n2t=j_IfH5?b1,k`I(pm/R@PoESe3-1VhY<2ogopi!<#@[[2Pr4X=GQoi"flD4e>\Kr)$'6&3q@hu+PNGF)PZ:O'_)*g,a.V2cSnl4S3/T%1edome.'umsPeo^@_T:_1kYc)2'$LiSk`jW191dZ7jrI:E@AbBa*C%kE?P:+C&)R`e>.%]S]^pN#A=0X]%"lIGPW[Dq'V[V\Vh-"P:%6PJqI=S'$kqE9`rs@SH,'`iE!#QFgGTL8UP[ZBX[o(^)9#O`"mXVm(T8]=M6/h#.Tcbb84TQ0*n@-&PUs0DRpfG2:9:ck.p+\(O&^pG).MIE['`f5Ro;VWLu'$r%!g*kjD'`'#G1R,Ciej)7'$0H(H#6MB6`U/RI?Y&60c++"cjip(qg4eN[CP*DX9ddrcBt&!Q$6E'7e4AL/El4TMH:L8g@64F+p4,L=M$h_N7.&^G`UL8-TJT?q&bXCsT@U2A\d&0cn+E5,T6`!eDq@9"#1(kqs6[Zp<)p;r6SmT3E.0eSSg(#_.\7_,-d:c*6:[oP=rfaWd-iY^h.N=T*!ss!Cmpn!7XCk0$K)\t*:r>:#p(ala_1/9G5K)=7l4aj<D!VRM_God4/[;dgS?*3VF@KT!\AV(?aa-0o/!@lh*<ZsY7Q1J6`^j6YAC<=IQ9g1j_49<8!SW-Dlu]1#jYWh8Fp`83<M=s,'A@"(pVd@fXkrilmRQVT^P=)8A$M.PWF`O2-a^D#AIrcJeg)ABNU]JYrfI=Na#Jl)P>0l2`MUcD5C9p1uGK;%>gF`U<d@`MB,e^E+6"mahad_f><82#jk&/0n\#)T0@Z2$QKr,ZqDB03aVjKT@gNHEW=4\90Tln<MGlj'X'kj1mlVASVsP%"p$8cHd\jRhSH:>U9-q!Yd`+0D8;+5.[4C\7.h_#5n?9tTL@1Q,QKbciBZT4t+m@bkk9QLSNsC_u.3:V0/pcR.M2=9.'^"EqL6l*aPR.l=K-,IjUGZ"6Ae>%CiK%]kdL*,)nK)Wm,;PV;rg"J,ol9^Jde=a3#aN6=M\GI_s998t@D=?UG::NOE;+Z=m#Wb$2.:;;X2N>:<g9'J"Xq[Y[)*d\A9-$V-0J<h#G;AZ'<a:E)DRat`144s$ZY@JgNVZGKAJuE/e:.[9Q]^`^r.ccdaF"t`[A$hmoqHS!ODu_4/l7sPC7AM,[8qn/9?6He(RS?@0d'p*+SM(b,qJHh]B(^cL#1<n*[fS\:%TM\TLnZM48cB4NEn;:&Q'2Pl2+Q=gYpH,<CNQ<HODO,Wf]=H=_0];Ug*GsVXDi"mq/LJj\;&[_I=8B-E.,:nA1RO71oFOFBeA=4"m;_B)Q/LqYO0D56Z#@?)`Dr?M/AEWP1db/dM//lHl3/0?,j]7X/1rDhbp7BHA2\9BG_]2/0kFWVci+*KgkQ+k;H`/3;U,FAhi![4!@YE."!Pu^WWklr=)PZ=/--sE:kkKGJf:~>endstream
 endobj
 xref
-0 20
+0 21
 0000000000 65535 f 
 0000000061 00000 n 
 0000000102 00000 n 
@@ -144,20 +151,21 @@ xref
 0000001930 00000 n 
 0000002110 00000 n 
 0000002288 00000 n 
-0000002580 00000 n 
-0000002650 00000 n 
-0000002961 00000 n 
-0000003022 00000 n 
+0000002475 00000 n 
+0000002774 00000 n 
+0000002844 00000 n 
+0000003155 00000 n 
+0000003216 00000 n 
 trailer
 <<
 /ID 
-[<18da6f4b28f1337e2081103649e1c87c><18da6f4b28f1337e2081103649e1c87c>]
+[<18cc624e8e99ae11d2915d52efce70d2><18cc624e8e99ae11d2915d52efce70d2>]
 % ReportLab generated PDF document -- digest (opensource)
 
-/Info 17 0 R
-/Root 16 0 R
-/Size 20
+/Info 18 0 R
+/Root 17 0 R
+/Size 21
 >>
 startxref
-5418
+5714
 %%EOF
